@@ -1,0 +1,8 @@
+{
+  "name": "POSTEX Enterprise HR & Digital Onboarding",
+  "description": "Enterprise-grade organization hierarchy, digital employee onboarding, and multi-tier Branch Manager & Central HR verification review platform for POSTEX",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

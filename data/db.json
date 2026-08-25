@@ -1,0 +1,21 @@
+{
+  "users": [],
+  "zones": [],
+  "branches": [],
+  "settings": {
+    "id": "org_postex",
+    "company_name": "POSTEX",
+    "logo": "",
+    "email": "info@postex.pk",
+    "phone": "+92 21 111 767 839",
+    "address": "Building 7C, Shahrah-e-Faisal, Karachi, Pakistan",
+    "website": "https://postex.pk",
+    "updated_by": "System Administrator",
+    "updated_date": "2026-08-22T00:00:00.000Z"
+  },
+  "auditLogs": [],
+  "loginHistory": [],
+  "applications": [],
+  "notifications": [],
+  "digital_employee_records": []
+}
